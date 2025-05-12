@@ -6,6 +6,11 @@ import Doctors from './sections/Doctors';
 import Services from './sections/Services';
 import Specialities from './sections/Specialities';
 import Insurance from './sections/Insurance';
+import Ourexpertus from './sections/Ourexpertus';
+import Facilities from './sections/Facilities';
+import Medicalopinion from './sections/Medicalopinion';
+
+
 
 function App() {
   const refs = {
@@ -31,6 +36,11 @@ function App() {
         <section ref={refs.services}><Services /></section>
         <section ref={refs.specialities}><Specialities /></section>
         <section ref={refs.insurance}><Insurance /></section>
+        <section ref={refs.insurance}><Ourexpertus/></section>
+        <section ref={refs.insurance}><Facilities/></section>
+         <section ref={refs.insurance}><Medicalopinion/></section>
+      
+        
       </div>
     </div>
   );
