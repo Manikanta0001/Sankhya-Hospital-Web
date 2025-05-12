@@ -10,6 +10,10 @@ import InfrastructureSection from './sections/InfrastructureSection';
 import FAQSection from './sections/FAQSection';
 import HealthTalkSection from './sections/HealthTalkSection';
 import BlogSection from './sections/BlogSection';
+import Ourexpertus from './sections/Ourexpertus';
+import Facilities from './sections/Facilities';
+import Medicalopinion from './sections/Medicalopinion';
+
 
 
 function App() {
@@ -41,6 +45,11 @@ function App() {
            <section ref={refs.insurance}><HealthTalkSection/></section>
             <section ref={refs.insurance}><BlogSection/></section>
             
+        <section ref={refs.insurance}><Ourexpertus/></section>
+        <section ref={refs.insurance}><Facilities/></section>
+         <section ref={refs.insurance}><Medicalopinion/></section>
+      
+        
       </div>
     </div>
   );
