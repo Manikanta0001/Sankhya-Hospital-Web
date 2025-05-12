@@ -15,6 +15,8 @@ import Facilities from './sections/Facilities';
 import Medicalopinion from './sections/Medicalopinion';
 
 
+import Testimonials from './sections/Testimonials';
+import Emergnecy from './sections/Emergnecy';
 
 function App() {
   const refs = {
@@ -50,6 +52,8 @@ function App() {
          <section ref={refs.insurance}><Medicalopinion/></section>
       
         
+        <section ref={refs.Testimonials}><Testimonials /></section>
+        <section ref={refs.Emergnecy}><Emergnecy /> </section>
       </div>
     </div>
   );

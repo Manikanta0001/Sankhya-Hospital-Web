@@ -3,6 +3,7 @@
 @tailwind components;
 @tailwind utilities;
 
+
 :root {
   --primary-color: #2563eb;
   /* Blue */
@@ -48,7 +49,20 @@ html {
 }
 
 
-
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+ 
+code {
+  font-family: "Inter", sans-serif;
+}
+ 
+html {
+  scroll-behavior: smooth;
+}
 
 /* :root {
   font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
