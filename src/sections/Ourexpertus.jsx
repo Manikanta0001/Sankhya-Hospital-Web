@@ -2,18 +2,18 @@ import React from "react";
 
 const testimonials = [
   {
-    name: "Dr. Arvind Menon",
-    title: "Consultant Neurosurgeon",
+    name: "Dr. Lakshmi Suchitra",
+    title: "General Surgeon",
     message:
       "Here at Sankhya, I can truly practice patient-first care. Time is not rushed, support is constant, and we are encouraged to treat every case as unique.",
-    image: "/Images/dr.aravind.png",
+    image: "/Images/dr.suchaitra.png",
   },
   {
-    name: "Dr. Shruti Desai",
-    title: "GI & Laparoscopic Surgeon",
+    name: "Dr. Anjani Kumar",
+    title: "Orthopaedic Surgeon",
     message:
       "Unlike many hospitals, Sankhya believes outcomes come from teamwork. It’s not just the surgery—it’s the whole care ecosystem.",
-    image: "/Images/dr.shruthi.png",
+    image: "/Images/dr.anjanikumar.png",
   },
 ];
 
@@ -23,9 +23,10 @@ function Ourexpertus() {
       <div className="max-w-7xl mx-auto">
         {/* Header Section */}
         <div className="mb-8">
-          <p className="text-[#175F74] font-semibold text-sm tracking-wide  border-[#175F74]  pb-1 mb-4">
-            OUR EXPERT VOICES
-          </p>
+          <div className="flex items-center gap-3 mb-3">
+            <span className="text-sm font-semibold text-[#175F74] uppercase tracking-wide">OUR EXPERT VOICES</span>
+            <span className="h-px w-[260px] bg-[#175F74] "></span>
+          </div>
           <h2 className="text-4xl font-bold mb-4">Voices of Care</h2>
           <p className="font-medium text-sm leading-6">
             At Sankhya Hospitals, our doctors don’t just provide exceptional
@@ -61,11 +62,12 @@ function Ourexpertus() {
 
         {/* Arrows */}
         <div className="flex justify-end gap-4 mt-10">
-          <button className="w-10 h-10 border border-black rounded-full flex items-center justify-center">
-            ←
+          <button className="flex items-center justify-center hover:bg-gray-200 p-2 rounded-full">
+              <img src="/Images/leftarrow.png" alt="Previous" className="w-8 h-8" />
+            
           </button>
-          <button className="w-10 h-10 border border-black rounded-full flex items-center justify-center">
-            →
+          <button className="flex items-center justify-center hover:bg-gray-200 p-2 rounded-full">
+            <img src="/Images/rightarrow.png" alt="Next" className="w-8 h-8" />
           </button>
         </div>
       </div>

@@ -16,7 +16,7 @@ const InfrastructureSection = () => {
       <div className="max-w-7xl mx-auto">
         {/* Section Header */}
         <div className="mb-8">
-          <span className="text-sm font-semibold text-[#175F74] uppercase tracking-wide flex items-center gap-3">
+          <span className="text-sm font-semibold text-[#175F74] uppercase tracking-wide flex items-center gap-3 mb-4">
             OUR INFRASTRUCTURE
             <span className="h-px w-24 bg-[#175F74]"></span>
           </span>
@@ -24,8 +24,7 @@ const InfrastructureSection = () => {
             Infrastructure Designed <br /> Around the Patient
           </h2>
           <p className="text-gray-900 mt-4 max-w-2xl">
-            We believe the environment you heal in matters just as much as the treatment you receive.
-            That’s why Sankhya Hospital offers:
+            We believe the environment you heal in matters just as much as the treatment you receive.That’s why Sankhya Hospital offers:
           </p>
         </div>
 

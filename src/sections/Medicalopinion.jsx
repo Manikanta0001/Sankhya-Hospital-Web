@@ -6,15 +6,15 @@ function Medicalopinion() {
       <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
         {/* Left Content */}
         <div>
-          <h2 className="text-3xl sm:text-4xl font-bold mb-4">
+          <h2 className="font-semibold text-[48px] leading-[56px] tracking-[0] font-inter mb-4">
             Get a Second Medical Opinion
           </h2>
 
-          <p className="text-[#E59035] text-sm font-semibold mb-2">
+          <p className="text-[#E59035] font-bold text-[14px] leading-[24px] tracking-[0] font-inter mb-4">
             Expert Guidance. Peace of Mind. No Delays.
           </p>
 
-          <p className="text-white text-[15px] leading-relaxed mb-6">
+          <p className="text-white font-medium text-[14px] leading-[24px] tracking-[0] font-inter mb-6">
             At Sankhya Hospitals, we understand the importance of confidence in
             your medical decisions. Our senior specialists are here to review
             your case and offer an informed second opinion — within 48 hours.

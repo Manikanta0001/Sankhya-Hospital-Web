@@ -32,9 +32,10 @@ function Facilities() {
   return (
     <div className="bg-white px-4 py-12 md:px-12 lg:px-20">
          <div className="mb-10 max-w-3xl">
-        <p className="text-[#175F74] font-semibold text-sm tracking-wide  border-[#175F74]  pb-1 mb-4">
-          OUR FACILITIES
-        </p>
+        <div className="flex items-center gap-3 mb-3">
+            <span className="text-sm font-semibold text-[#175F74] uppercase tracking-wide">Our Doctors</span>
+            <span className="h-px w-[260px] bg-[#175F74] "></span>
+          </div>
         <h2 className="font-semibold text-[41px] leading-[56px] tracking-[0px] font-inter">
           Built for Excellence. Trusted by Thousands.
         </h2>
@@ -45,7 +46,7 @@ function Facilities() {
         {facilities.map((item, index) => (
           <div
             key={index}
-            className="bg-[#F3F9FB] p-6 rounded-xl shadow-sm flex flex-col items-center text-center "
+            className="bg-[#F3F9FB] p-6 rounded-2xl shadow-sm flex flex-col items-center text-center "
           >
             <img src={item.icon} alt="" className="w-12 h-12 mb-4" />
             <h3 className="text-sm font-semibold text-[#175F74] mb-1">{item.title}</h3>
