@@ -35,11 +35,11 @@ export default function TopBar() {
 
       {/* Right: Social Icons */}
       <div className="flex gap-4 mr-8 text-white text-lg">
-        <a href="#" aria-label="YouTube"><img src={Youtube} alt="YouTube" className="w-6 h-6" /></a>
-        <a href="#" aria-label="Facebook"><img src={Facebook} alt="Facebook" className="w-6 h-6" /></a>
-        <a href="#" aria-label="LinkedIn"><img src={LinkedIn} alt="LinkedIn" className="w-6 h-6" /></a>
-        <a href="#" aria-label="Twitter"><img src={Twitter} alt="Twitter" className="w-6 h-6" /></a>
-        <a href="#" aria-label="Instagram"><img src={Instagram} alt="Instagram" className="w-6 h-6" /></a>
+        <a href="https://www.youtube.com/@sankhyahospitals" aria-label="YouTube"><img src={Youtube} alt="YouTube" className="w-6 h-6" /></a>
+        <a href="https://www.facebook.com/sankhyahospitalshyd" aria-label="Facebook"><img src={Facebook} alt="Facebook" className="w-6 h-6" /></a>
+        <a href="https://www.linkedin.com/company/sankhyahospitals/" aria-label="LinkedIn"><img src={LinkedIn} alt="LinkedIn" className="w-6 h-6" /></a>
+        <a href="https://x.com/SankhyaH99913" aria-label="Twitter"><img src={Twitter} alt="Twitter" className="w-6 h-6" /></a>
+        <a href="https://www.instagram.com/sankhyahospitals/" aria-label="Instagram"><img src={Instagram} alt="Instagram" className="w-6 h-6" /></a>
       </div>
     </div>
   );

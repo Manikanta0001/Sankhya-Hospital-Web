@@ -38,11 +38,16 @@ const Footer = () => {
       <div>
         <p className="font-bold mb-2">Follow Us On:</p>
         <div className="flex gap-4 text-2xl">
-          <img src={Youtube} alt="Youtube" className="w-6 h-6" />
+          {/* <img src={Youtube} alt="Youtube" className="w-6 h-6" />
            <img src={Facebook} alt="Faceboo" className="w-6 h-6" />
           <img src={LinkedIn} alt="LinkedIn" className="w-6 h-6" />
           <img src={Twitter} alt="Twitter" className="w-6 h-6" />
-          <img src={Instagram} alt="Instagram" className="w-6 h-6" />
+          <img src={Instagram} alt="Instagram" className="w-6 h-6" /> */}
+           <a href="https://www.youtube.com/@sankhyahospitals" aria-label="YouTube"><img src={Youtube} alt="YouTube" className="w-6 h-6" /></a>
+                  <a href="https://www.facebook.com/sankhyahospitalshyd" aria-label="Facebook"><img src={Facebook} alt="Facebook" className="w-6 h-6" /></a>
+                  <a href="https://www.linkedin.com/company/sankhyahospitals/" aria-label="LinkedIn"><img src={LinkedIn} alt="LinkedIn" className="w-6 h-6" /></a>
+                  <a href="https://x.com/SankhyaH99913" aria-label="Twitter"><img src={Twitter} alt="Twitter" className="w-6 h-6" /></a>
+                  <a href="https://www.instagram.com/sankhyahospitals/" aria-label="Instagram"><img src={Instagram} alt="Instagram" className="w-6 h-6" /></a>
         </div>
       </div>
     </div>
