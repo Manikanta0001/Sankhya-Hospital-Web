@@ -14,5 +14,22 @@ export default {
       },
     },
   },
-  plugins: [],
+  plugins: [
+    function ({ addUtilities }) {
+      addUtilities({
+        '.text-stroke': {
+          '-webkit-text-stroke': '1px black',
+          'color': 'white', // optional, sets fill
+        },
+        '.text-stroke-2': {
+          '-webkit-text-stroke': '2px black',
+          'color': 'white',
+        },
+        '.text-stroke-orange': {
+          '-webkit-text-stroke': '1px orange',
+          'color': 'white',
+        },
+      });
+    },
+  ],
 };

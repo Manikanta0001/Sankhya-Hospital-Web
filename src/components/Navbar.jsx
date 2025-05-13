@@ -30,7 +30,7 @@ const Navbar = ({ scrollToSection }) => {
           {navItems.map((item) => (
             <li
               key={item}
-              className="cursor-pointer hover:text-blue-600 transition"
+              className=" text-lg font-medium hover:scale-110 hover:text-orange-400 hover:drop-shadow-lg transition duration-300 ease-in-out cursor-pointer"
               onClick={() => handleNavClick(item.toLowerCase())}
             >
               {item}

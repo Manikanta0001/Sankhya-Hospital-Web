@@ -44,20 +44,22 @@ function App() {
         <section ref={refs.home}><Home /></section>
         <section ref={refs.about}><About /></section>
          <section ref={refs.specialities}><Specialities /></section>
-        <section ref={refs.doctors}><Doctors /></section>
+        <section id="doctors" ref={refs.doctors}><Doctors scrollToSection={scrollToSection} /></section>
         <section ref={refs.services}><Services /></section>
        
         {/* <section ref={refs.insurance}><Insurance /></section> */}
-         <section ref={refs.insurance}><InfrastructureSection/></section>
-          <section ref={refs.Testimonials}><Testimonials /></section>
-           <section ref={refs.Emergnecy}><Emergnecy /> </section>
-            <section ref={refs.insurance}><Ourexpertus/></section>
-             <section ref={refs.insurance}><HealthTalkSection/></section>
-              <section ref={refs.insurance}><Facilities/></section>
-         <section ref={refs.insurance}><Medicalopinion/></section>
-          <section ref={refs.insurance}><FAQSection/></section>
+         <section ><InfrastructureSection/></section>
+          <section ><Testimonials /></section>
+           <section ><Emergnecy /> </section>
+            <section ><Ourexpertus/></section>
+             <section ><HealthTalkSection/></section>
+              <section ><Facilities/></section>
+         <section ><Medicalopinion/></section>
+          <section ><FAQSection/></section>
           
-            <section ref={refs.insurance}><BlogSection/></section>
+            <section ><BlogSection/></section>
+
+            
             
        
        
