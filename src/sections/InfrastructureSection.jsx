@@ -1,4 +1,6 @@
 import React from 'react';
+import TickIcon from '../assets/diamond 1.png';
+import HospitalVideo from '../assets/3197638-hd_1920_1080_25fps.mp4';
 
 const InfrastructureSection = () => {
   const features = [
@@ -32,32 +34,31 @@ const InfrastructureSection = () => {
         {/* Content Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-start">
           {/* Features List */}
-         <ul className="space-y-4">
-  {features.map((feature, index) => (
-    <li key={index} className="flex items-start gap-3">
-      <img
-        src="src/assets/diamond 1.png"  // <-- Replace with your actual tick image path
-        alt="Tick mark"
-        className="w-5 h-5 mt-1 flex-shrink-0"
-      />
-      <span className="text-gray-900 text-[15px] leading-relaxed">{feature}</span>
-    </li>
-  ))}
-</ul>
+          <ul className="space-y-4">
+            {features.map((feature, index) => (
+              <li key={index} className="flex items-start gap-3">
+                <img
+                  src={TickIcon}
+                  alt="Tick mark"
+                  className="w-5 h-5 mt-1 flex-shrink-0"
+                />
+                <span className="text-gray-900 text-[15px] leading-relaxed">{feature}</span>
+              </li>
+            ))}
+          </ul>
 
           {/* Video Box */}
           <div className="w-full">
-           <video
-  autoPlay
-  muted
-  loop
-  playsInline
-  className="rounded-lg w-full h-auto shadow-md"
-  poster=""
->
-  <source src="src/assets/3197638-hd_1920_1080_25fps.mp4" type="video/mp4" />
-  Your browser does not support the video tag.
-</video>
+            <video
+              autoPlay
+              muted
+              loop
+              playsInline
+              className="rounded-lg w-full h-auto shadow-md"
+            >
+              <source src={HospitalVideo} type="video/mp4" />
+              Your browser does not support the video tag.
+            </video>
           </div>
         </div>
       </div>

@@ -1,4 +1,6 @@
 import React from 'react';
+import TalkImage from '../assets/Group 3.png';
+import TickIcon from '../assets/diamond 1.png';
 
 const topics = [
   "How to Prepare for Surgery",
@@ -18,9 +20,9 @@ const HealthTalkSection = () => {
         <div className="relative space-y-8">
           <div className="relative z-10">
             <img
-              src="src/assets/Group 3.png"
+              src={TalkImage}
               alt="Health Talk 1"
-              className="rounded-lg w-full md:w-[80%]"
+              className="rounded-lg w-full md:w-[70%]"
             />
           </div>
         </div>
@@ -51,7 +53,7 @@ const HealthTalkSection = () => {
             {topics.map((topic, index) => (
               <li key={index} className="flex items-start gap-3">
                 <img
-                  src="src/assets/diamond 1.png"
+                  src={TickIcon}
                   alt="Tick mark"
                   className="w-5 h-5 mt-1 flex-shrink-0"
                 />

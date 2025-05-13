@@ -1,23 +1,26 @@
 import React from 'react';
+import BlogImage1 from '../assets/Frame 240.png';
+import BlogImage2 from '../assets/Frame 240 (1).png';
+import BlogImage3 from '../assets/Frame 240 (2).png';
 
 const blogPosts = [
   {
     title: "Preventive Healthcare: Why Annual Checkups Matter",
     description:
       "Routine checkups help detect health issues early and keep chronic conditions in check. Learn how prevention is your first step to long-term wellness.",
-    image: "src/assets/Frame 240.png", // Replace with your actual image paths
+    image: BlogImage1,
   },
   {
     title: "Managing Diabetes: Small Changes, Big Impact",
     description:
       "With the right lifestyle choices and medical guidance, diabetes can be managed effectively. Read how simple habits lead to major health improvements.",
-    image: "src/assets/Frame 240 (1).png",
+    image: BlogImage2,
   },
   {
     title: "Children’s Health: Building Strong Immunity Naturally",
     description:
       "A balanced diet, good sleep, and regular vaccinations can build a child’s immunity. Here’s what every parent should know about raising healthy kids.",
-    image: "src/assets/Frame 240 (2).png",
+    image: BlogImage3,
   },
 ];
 
@@ -68,6 +71,10 @@ const BlogSection = () => {
             View More
           </button>
         </div>
+
+      </div>
+      
+      <div className='h-[350px]'>
 
       </div>
     </section>
