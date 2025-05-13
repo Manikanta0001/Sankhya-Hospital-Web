@@ -78,7 +78,7 @@ const Home = ({ scrollToSection }) => {
           Welcome to Sankhya <br />
           Hospital – Your <br />
           <span className="text-orange-500">Health</span>, Our{' '}
-          <span className="text-green-800">Priority</span>
+          <span className="text-green-300">Priority</span>
         </h1>
         <p className="text-sm md:text-base text-gray-800 mt-4 font-medium drop-shadow-md">
           Trusted care, expert doctors, advanced diagnostics
