@@ -23,7 +23,7 @@ const InfrastructureSection = () => {
             <span className="h-px w-24 bg-[#175F74]"></span>
           </span>
           <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mt-2">
-            Infrastructure Designed <br /> Around the Patient
+            Infrastructure Designed Around the Patient
           </h2>
           <p className="text-gray-900 mt-4 max-w-2xl">
             We believe the environment you heal in matters just as much as the treatment you receive.That’s why Sankhya Hospital offers:
