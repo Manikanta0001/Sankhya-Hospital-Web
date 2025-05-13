@@ -1,5 +1,6 @@
 import React from "react";
-import { FaQuoteLeft, FaStar } from "react-icons/fa";
+import { FaStar, FaStarHalfAlt, FaRegStar } from "react-icons/fa";
+
 
 const testimonials = [
   {
@@ -20,20 +21,45 @@ const testimonials = [
 ];
 
 const StarRating = ({ rating }) => {
-  const fullStars = Math.floor(rating);
-  const stars = Array.from({ length: 5 }, (_, i) => (
-    <FaStar
-      key={i}
-      className={i < fullStars ? "text-yellow-400" : "text-gray-300"}
-    />
-  ));
-  return (
-    <div className="flex items-center mt-2 text-sm">
-      {stars}
-      <span className="text-gray-700 ml-2">{rating}/5</span>
-    </div>
-  );
-};
+    const fullStars = Math.floor(rating);
+    const hasHalfStar = rating % 1 >= 0.5;
+    const emptyStars = 5 - fullStars - (hasHalfStar ? 1 : 0);
+  
+    return (
+      <div className="flex items-center mt-2 text-sm">
+        {/* Full Stars */}
+        {Array.from({ length: fullStars }).map((_, i) => (
+          <img
+            key={`full-${i}`}
+            src="/Images/fullstar.png"
+            alt="Full Star"
+            className="w-5 h-5"
+          />
+        ))}
+  
+        {/* Half Star (if needed) */}
+        {hasHalfStar && (
+          <img
+            src="/Images/halfstar.png"
+            alt="Half Star"
+            className="w-5 h-5"
+          />
+        )}
+  
+        {/* Empty Stars */}
+        {Array.from({ length: emptyStars }).map((_, i) => (
+          <img
+            key={`empty-${i}`}
+            src="/images/star-empty.png"
+            alt="Empty Star"
+            className="w-5 h-5"
+          />
+        ))}
+  
+        <span className="text-gray-700 ml-2">{rating}/5</span>
+      </div>
+    );
+  };
 
 const Testimonials = () => {
   return (
@@ -71,22 +97,17 @@ const Testimonials = () => {
           <button className="bg-orange-400 text-white px-6 py-2 rounded-full font-medium hover:bg-orange-500 transition-colors w-full sm:w-auto">
             Write Review
           </button>
-          <div className="flex gap-4">
-            <button className="p-2 border rounded-full hover:bg-gray-100 transition-colors">
-              <svg xmlns="http://www.w3.org/2000/svg" height="24" viewBox="0 -960 960 960" width="24" fill="#1f1f1f">
-                <path d="m480-320 56-56-64-64h168v-80H472l64-64-56-56-160 160 160 160Zm0 240q-83 0-156-31.5T197-197q-54-54-85.5-127T80-480q0-83 31.5-156T197-763q54-54 127-85.5T480-880q83 0 156 31.5T763-763q54 54 85.5 127T880-480q0 83 31.5 156T763-197q-54 54-127 85.5T480-80Zm0-80q134 0 227-93t93-227q0-134-93-227t-227-93q-134 0-227 93t-93 227q0 134 93 227t227 93Zm0-320Z"/>
-              </svg>
-            </button>
-            <button className="p-2 border rounded-full hover:bg-gray-100 transition-colors">
-              <img 
-                src="/Vector.png" 
-                alt="Next" 
-                width="21" 
-                height="24" 
-                loading="lazy"
-              />
-            </button>
-          </div>
+          
+          <div className="flex justify-end gap-4 mt-10">
+          <button className="flex items-center justify-center hover:bg-gray-200 p-2 rounded-full">
+              <img src="/Images/leftarrow.png" alt="Previous" className="w-8 h-8" />
+           
+          </button>
+          <button className="flex items-center justify-center hover:bg-gray-200 p-2 rounded-full">
+            <img src="/Images/rightarrow.png" alt="Next" className="w-8 h-8" />
+          </button>
+        </div>
+        
         </div>
       </div>
     </section>
