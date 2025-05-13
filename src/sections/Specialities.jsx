@@ -27,12 +27,10 @@ const Specialities = () => {
   return (
     <div className="bg-[#F5F5F1] px-4 py-12 md:px-20">
       <div className="mb-8">
-        <div className="flex items-center gap-4 mb-2">
-          <h4 className="font-semibold text-[16px] leading-[24px] tracking-[0]  text-[#175F74] font-inter uppercase tracking-small">
-            Our Specialities
-          </h4>
-          <div className="flex-grow h-px bg-[#175F74]"></div>
-        </div>
+       <div className="flex items-center gap-3 mb-3">
+            <span className="text-sm font-semibold text-[#175F74] uppercase tracking-wide">OUR SPECIALITIES</span>
+            <span className="h-px w-[260px] bg-[#175F74] "></span>
+          </div>
 
         <h2 className="font-semibold text-[41px] leading-[56px] tracking-[0] font-inter">
           Comprehensive Medical <span className="text-[#175F74]">Care</span>

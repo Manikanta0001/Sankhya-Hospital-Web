@@ -8,9 +8,10 @@ const About = () => {
         
         {/* Left Text Content */}
         <div>
-          <h4 className="text-sm font-semibold text-[#175F74] uppercase tracking-wider   ">
-          About Us 
-          </h4>
+          <div className="flex items-center gap-3 mb-3">
+            <span className="text-sm font-semibold text-[#175F74] uppercase tracking-wide">ABOUT US</span>
+            <span className="h-px w-[260px] bg-[#175F74] "></span>
+          </div>
           <h2 className="font-semibold text-[41px] leading-[56px] tracking-[0] font-inter mb-4">
             Where <span className="text-[#175F74]">Compassion</span> Meets <br />
             Clinical <span className="text-[#E59035]">Excellence</span>

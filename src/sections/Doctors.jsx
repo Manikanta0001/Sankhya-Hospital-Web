@@ -10,17 +10,17 @@ const doctors = [
   {
     name: 'Dr. Maitrayee Chennu',
     specialty: 'Gynecologist and Laparoscopic Surgeon',
-    image: Doctor1,
+    image: '/Images/dr.maitrayee.png',
   },
   {
     name: 'Dr. Karanam Madhuri',
     specialty: 'General Physician',
-    image: Doctor2,
+    image: '/Images/dr.divya.png',
   },
   {
     name: 'Dr. Kallepalli Divya',
     specialty: 'ENT Specialist',
-    image: Doctor3,
+    image: '/Images/dr.maduri.png',
   },
 ];
 
