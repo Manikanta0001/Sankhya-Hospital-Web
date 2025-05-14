@@ -40,18 +40,17 @@ const BlogSection = () => {
         </h2>
 
         <p className="text-gray-600 mt-4 max-w-2xl leading-relaxed">
-          Stay informed with expert-backed articles on wellness, prevention, and recovery —
-          because better knowledge leads to better health.
+          Stay informed with expert-backed articles on wellness, prevention, and recovery — because better knowledge leads to better health.
         </p>
 
         {/* Blog cards */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mt-10">
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 mt-10">
           {blogPosts.map((post, index) => (
             <div key={index} className="bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-md transition-shadow duration-200">
               <img
                 src={post.image}
                 alt={post.title}
-                className="w-full h-42 object-cover"
+                className="w-full h-[200px] sm:h-[220px] md:h-[240px] object-cover"
               />
               <div className="p-4">
                 <h3 className="text-[16px] font-semibold text-gray-900 mb-2 leading-snug">
@@ -71,12 +70,10 @@ const BlogSection = () => {
             View More
           </button>
         </div>
-
       </div>
-      
-      <div className='h-[350px]'>
 
-      </div>
+      {/* Optional spacing */}
+      <div className="mt-20 lg:mt-[350px]"></div>
     </section>
   );
 };

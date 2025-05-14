@@ -32,26 +32,32 @@ const FAQSection = () => {
   };
 
   return (
-    <section className="bg-white py-16 px-4 sm:px-8 lg:px-16">
-      <div className="max-w-3xl mx-auto text-center mb-12">
-        <h2 className="text-3xl sm:text-4xl font-bold text-gray-900">Frequently asked questions</h2>
-        <p className="text-gray-600 mt-4">Everything you need to know about the product and billing.</p>
+    <section className="bg-white py-12 sm:py-16 px-4 sm:px-8 lg:px-16">
+      <div className="max-w-3xl mx-auto text-center mb-8 sm:mb-12">
+        <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900">
+          Frequently Asked Questions
+        </h2>
+        <p className="text-gray-600 mt-2 sm:mt-4 text-sm sm:text-base">
+          Everything you need to know about our services and billing.
+        </p>
       </div>
 
       <div className="max-w-3xl mx-auto space-y-4">
         {faqs.map((faq, index) => (
           <div key={index} className="border-b border-gray-200 pb-4">
             <button
-  onClick={() => toggle(index)}
-  className="w-full flex justify-between items-center text-left font-semibold text-[16px] py-3 focus:outline-none"
->
-  <span>{faq.question}</span>
-  <span className="ml-4 flex items-center justify-center w-6 h-6 rounded-full border border-gray-900 text-[#175F74] text-base">
-    {openIndex === index ? '−' : '+'}
-  </span>
-</button>
+              onClick={() => toggle(index)}
+              className="w-full flex justify-between items-center text-left font-semibold text-base sm:text-lg py-3 focus:outline-none"
+            >
+              <span>{faq.question}</span>
+              <span className="ml-4 flex items-center justify-center w-6 h-6 rounded-full border border-gray-900 text-[#175F74] text-sm sm:text-base">
+                {openIndex === index ? '−' : '+'}
+              </span>
+            </button>
             {openIndex === index && (
-              <div className="text-gray-900 text-[15px] mt-2 leading-relaxed">{faq.answer}</div>
+              <div className="text-gray-900 text-sm sm:text-base mt-2 leading-relaxed">
+                {faq.answer}
+              </div>
             )}
           </div>
         ))}
