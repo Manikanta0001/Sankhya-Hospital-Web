@@ -1,7 +1,7 @@
 // src/sections/Home.jsx
 import React from 'react';
 import { FaPhoneAlt, FaCalendarAlt, FaStethoscope, FaComments } from 'react-icons/fa';
-import homeBgVideo from '../assets/dna3.mp4';
+import homeBgVideo from '../assets/bg-video.mp4';
 import DoctorImg from '../assets/female2.png';
 
 const Home = ({ scrollToSection }) => {
