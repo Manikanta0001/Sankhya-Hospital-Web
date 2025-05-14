@@ -18,13 +18,21 @@ export default {
     function ({ addUtilities }) {
       addUtilities({
         '.text-stroke': {
-          '-webkit-text-stroke': '1px black',
+          '-webkit-text-stroke': '',
           'color': 'white', // optional, sets fill
         },
         '.text-stroke-2': {
           '-webkit-text-stroke': '2px black',
           'color': 'white',
         },
+        '.text-stroke-4': {
+  '-webkit-text-stroke': '1px white',
+  'color': '#C2410C', // Tailwind's orange-800
+},
+'.text-stroke-5': {
+  '-webkit-text-stroke': '1px white',
+  'color': '#15803D', // Tailwind's green-700
+},
         '.text-stroke-orange': {
           '-webkit-text-stroke': '1px orange',
           'color': 'white',
