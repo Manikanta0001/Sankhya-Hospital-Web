@@ -17,7 +17,7 @@ const InfrastructureSection = () => {
     <section className="relative bg-white py-16 px-4 sm:px-8 lg:px-16">
       <div className="max-w-7xl mx-auto">
         {/* Section Header */}
-        <div className="mb-8">
+        <div className="mb-10">
           <span className="text-sm font-semibold text-[#175F74] uppercase tracking-wide flex items-center gap-3 mb-4">
             OUR INFRASTRUCTURE
             <span className="h-px w-24 bg-[#175F74]"></span>
@@ -25,13 +25,13 @@ const InfrastructureSection = () => {
           <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mt-2">
             Infrastructure Designed Around the Patient
           </h2>
-          <p className="text-gray-900 mt-4 max-w-2xl">
-            We believe the environment you heal in matters just as much as the treatment you receive.That’s why Sankhya Hospital offers:
+          <p className="text-gray-700 mt-4 max-w-2xl text-sm sm:text-base">
+            We believe the environment you heal in matters just as much as the treatment you receive. That’s why Sankhya Hospital offers:
           </p>
         </div>
 
         {/* Content Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-start">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-10 items-start">
           {/* Features List */}
           <ul className="space-y-4">
             {features.map((feature, index) => (
@@ -41,7 +41,7 @@ const InfrastructureSection = () => {
                   alt="Tick mark"
                   className="w-5 h-5 mt-1 flex-shrink-0"
                 />
-                <span className="text-gray-900 text-[15px] leading-relaxed">{feature}</span>
+                <span className="text-gray-800 text-[15px] leading-relaxed">{feature}</span>
               </li>
             ))}
           </ul>
