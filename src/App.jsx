@@ -168,7 +168,7 @@ function App() {
     <>
       <Navbar />
       <Routes>
-        <Route path="/home" element={<LandingPage />} />
+        <Route path="/" element={<LandingPage />} />
         {/* <Route path="/home" element={<HomePage />} /> */}
         <Route path="/about" element={<AboutPage />} />
         <Route path="/doctors" element={<DoctorsPage />} />
