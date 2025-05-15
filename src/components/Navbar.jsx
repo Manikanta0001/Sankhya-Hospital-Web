@@ -82,7 +82,7 @@ const Navbar = () => {
   const handleMenuToggle = () => setMenuOpen(!menuOpen);
 
   const navItems = [
-    { name: "Home", path: "/home" },
+    { name: "Home", path: "/" },
     { name: "About", path: "/about" },
     { name: "Doctors", path: "/doctors" },
     { name: "Services", path: "/services" },
