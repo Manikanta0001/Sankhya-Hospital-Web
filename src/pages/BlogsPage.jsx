@@ -88,7 +88,7 @@ const BlogArticle = () => {
         </div>
       ))}
     </div>
-    <div className="relative">
+    <div className="relative mt-80">
         <div className="absolute top-[-350px] left-1/2 transform -translate-x-1/2 w-full max-w-6xl z-20">
           <ContactUs />
         </div>
